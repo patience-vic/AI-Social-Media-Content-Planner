@@ -121,7 +121,7 @@ def create_weekly_calendar(themes):
     """
 
     response = client.models.generate_content(
-        model="gemini-3.8-flash",
+        model="gemini-3.5-flash-lite",
         contents=writing_prompt
     )
 
